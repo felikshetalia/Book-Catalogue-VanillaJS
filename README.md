@@ -1,6 +1,7 @@
 # Book Catalogue (VanillaJS-Vite)
 
 A single page app for a book catalogue in vanilla vite (pure HTML+CSS+JS)
+Recruitment task from Innowise
 Task link: https://drive.google.com/file/d/1swszcMU9rF_-zRJaA2VchPuU_d7yrAbs/view
 
 # How to run the application?
